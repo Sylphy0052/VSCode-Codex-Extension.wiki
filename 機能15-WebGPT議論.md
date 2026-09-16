@@ -117,6 +117,7 @@ ChatGPT側から返ってきた文章は**議論の資料**であり、ローカ
 | `src/webGpt/browser.ts` | CDP接続の確認、Chromeの起動、環境別のパス解決 |
 | `src/webGpt/cli.ts` | Codex向けのPlaywright CLI設定の準備 |
 | `src/webGpt/discussion.ts` | 入力の検証、開始指示の組み立て |
+| `src/view/webGptDiscussionCommand.ts` | コマンドの入口。入力を集めて起動元のセッションへ流す |
 
 ## 前提
 
@@ -125,6 +126,7 @@ ChatGPT側から返ってきた文章は**議論の資料**であり、ローカ
 
 ## 関連
 
+- 主な実装: `src/webGpt/browser.ts`、`src/webGpt/cli.ts`、`src/webGpt/discussion.ts`、`src/view/webGptDiscussionCommand.ts`
 - 関連設定: `agent.webGpt.cdpEndpoint`（[全設定一覧](全設定一覧)）
 - 仕様の原文: リポジトリの `docs/webgpt-discussion.md`
 - 次に読む: [機能16-ログと開発基盤](機能16-ログと開発基盤)
