@@ -2,7 +2,7 @@
 
 **ひとことで言うと**: CLIを拡張する仕組み（MCPサーバー、hooks、skills、plugins、apps）の一覧・状態表示・切り替え、そして他エージェントからの設定インポート。
 
-対象は `main` の `3156f40`（2026-09-15）。
+対象は `main` の `42a0711`（2026-09-18）。
 
 ![CLIごとにできることの差](images/f08-capability-matrix.png)
 
